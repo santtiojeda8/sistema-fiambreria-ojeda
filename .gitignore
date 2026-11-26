@@ -1,0 +1,50 @@
+# ==========================================
+# IDEs y Editores (IntelliJ IDEA y VS Code)
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ==========================================
+# Backend (Java / Maven / Spring Boot)
+# ==========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+*.log
+
+# ==========================================
+# Frontend (Node / React / Vite)
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.vite/
+
+# ==========================================
+# Variables de entorno y credenciales
+# ==========================================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# ==========================================
+# Sistema Operativo
+# ==========================================
+.DS_Store
+Thumbs.db
+*~
